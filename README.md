@@ -72,9 +72,9 @@
   <a href="https://cartcraft-sigma.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cartcraft-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-cartcraft-light.svg" /><img src="./assets/card-cartcraft-light.svg" alt="CartCraft" width="48%" /></picture></a>&nbsp;<a href="https://doc-summarizer-sarayu.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-docsummarizer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-docsummarizer-light.svg" /><img src="./assets/card-docsummarizer-light.svg" alt="Doc-Summarizer" width="48%" /></picture></a>
   <br />
   <sub>
-    <a href="https://cartcraft-sigma.vercel.app"><b>CartCraft Live ↗</b></a> · <a href="https://github.com/Sarayu-123/CartCraft">Source</a>
+    <a href="https://cartcraft-sigma.vercel.app"><b>CartCraft Live</b></a> · <a href="https://github.com/Sarayu-123/CartCraft">Source</a>
     &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-    <a href="https://doc-summarizer-sarayu.vercel.app"><b>Doc-Summarizer Live ↗</b></a> · <a href="https://github.com/Sarayu-123/Doc-Summarizer-">Source</a>
+    <a href="https://doc-summarizer-sarayu.vercel.app"><b>Doc-Summarizer Live</b></a> · <a href="https://github.com/Sarayu-123/Doc-Summarizer-">Source</a>
   </sub>
 
   <br /><br />
@@ -82,9 +82,9 @@
   <a href="https://vaarthaanveshana.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaartha-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-vaartha-light.svg" /><img src="./assets/card-vaartha-light.svg" alt="VaarthaAnveshana" width="48%" /></picture></a>&nbsp;<a href="https://resume-reviewer-ai-eight.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-resumereviewer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-resumereviewer-light.svg" /><img src="./assets/card-resumereviewer-light.svg" alt="Resume Reviewer AI" width="48%" /></picture></a>
   <br />
   <sub>
-    <a href="https://vaarthaanveshana.vercel.app/"><b>VaarthaAnveshana Live ↗</b></a> · <a href="https://github.com/Sarayu-123/VaarthaAnveshana">Source</a>
+    <a href="https://vaarthaanveshana.vercel.app/"><b>VaarthaAnveshana Live</b></a> · <a href="https://github.com/Sarayu-123/VaarthaAnveshana">Source</a>
     &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-    <a href="https://resume-reviewer-ai-eight.vercel.app/"><b>Resume Reviewer Live ↗</b></a> · <a href="https://github.com/Sarayu-123/resume-reviewer-ai">Source</a>
+    <a href="https://resume-reviewer-ai-eight.vercel.app/"><b>Resume Reviewer Live</b></a> · <a href="https://github.com/Sarayu-123/resume-reviewer-ai">Source</a>
   </sub>
 
   <br /><br />
@@ -92,9 +92,9 @@
   <a href="https://carnatic-analyzer-carnatic-analyzer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-carnatic-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-carnatic-light.svg" /><img src="./assets/card-carnatic-light.svg" alt="Carnatic-Analyzer" width="48%" /></picture></a>&nbsp;<a href="https://github.com/Sarayu-123/n8n-ai-content-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-n8n-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-n8n-light.svg" /><img src="./assets/card-n8n-light.svg" alt="n8n AI Content Automation" width="48%" /></picture></a>
   <br />
   <sub>
-    <a href="https://carnatic-analyzer-carnatic-analyzer.vercel.app"><b>Carnatic-Analyzer Live ↗</b></a> · <a href="https://github.com/Sarayu-123/Carnatic-Analyzer">Source</a>
+    <a href="https://carnatic-analyzer-carnatic-analyzer.vercel.app"><b>Carnatic-Analyzer Live</b></a> · <a href="https://github.com/Sarayu-123/Carnatic-Analyzer">Source</a>
     &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/Sarayu-123/n8n-ai-content-automation"><b>n8n Automation Repo →</b></a> · <a href="https://github.com/Sarayu-123/UPSK"><b>UPSK Systems Portfolio →</b></a>
+    <a href="https://github.com/Sarayu-123/n8n-ai-content-automation"><b>n8n Automation Repo</b></a> · <a href="https://github.com/Sarayu-123/UPSK"><b>UPSK Systems Portfolio</b></a>
   </sub>
 </div>
 
@@ -111,11 +111,7 @@
 ## 🎨 TECH STACK
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,sklearn,postgres,mysql,docker,vercel,git,github,githubactions&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,sklearn,postgres,mysql,docker,vercel,git,github,githubactions&perline=8&theme=light" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,sklearn,postgres,mysql,docker,vercel,git,github,githubactions&perline=8&theme=light" />
-  </picture>
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,sklearn,postgres,mysql,docker,vercel,git,github,githubactions&perline=8" />
 
   <br /><br />
 
@@ -151,14 +147,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarayu-123&layout=compact&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&border_color=164E63" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarayu-123&layout=compact&bg_color=FFFFFF&title_color=0891B2&text_color=1E293B&border_color=A5F3FC" />
     <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarayu-123&layout=compact&bg_color=FFFFFF&title_color=0891B2&text_color=1E293B&border_color=A5F3FC" height="165" />
-  </picture>
-
-  <br /><br />
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sarayu-123&bg_color=0D1117&color=F472B6&line=22D3EE&point=FBBF24&area=true&area_color=8B5CF6&custom_title=Commit%20Activity%20Pulse" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sarayu-123&bg_color=FFFFFF&color=6366F1&line=EC4899&point=06B6D4&area=true&area_color=C4B5FD&custom_title=Commit%20Activity%20Pulse" />
-    <img alt="Commit Activity Pulse" src="https://github-readme-activity-graph.vercel.app/graph?username=Sarayu-123&bg_color=FFFFFF&color=6366F1&line=EC4899&point=06B6D4&area=true&area_color=C4B5FD&custom_title=Commit%20Activity%20Pulse" width="100%" />
   </picture>
 </div>
 
