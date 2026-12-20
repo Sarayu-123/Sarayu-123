@@ -43,30 +43,9 @@ I enjoy building practical applications using AI, Machine Learning, Generative A
 
 ## 🚀 Featured Projects
 
-### 1. Resume Reviewer AI
-An AI-powered application that analyzes resumes, evaluates skills, and provides improvement suggestions.
+## 🚀 Featured Projects
 
-[View Project](https://github.com/Sarayu-123/resume-reviewer-ai)
-
-### 2. Fake News Verifier – VaarthaAnveshana
-A machine learning-based application that analyzes news content and predicts its credibility.
-
-[View Project](https://github.com/Sarayu-123/VaarthaAnveshana)
-
-### 3. Doc Summarizer
-A document summarization application leveraging Retrieval-Augmented Generation (RAG).
-
-[View Project](https://github.com/Sarayu-123/Doc-Summarizer-)
-
-### 4. AI Content Automation & Auto-Publishing
-An automated content generation and publishing workflow using n8n, Ollama and WordPress.
-
-[View Project](https://github.com/Sarayu-123/n8n-ai-content-automation)
-
-### 5. CartCraft
-A product-focused e-commerce UI development project.
-
-[View Project](https://github.com/Sarayu-123/CartCraft)
+\<table> \<tr> \<td width="50%"> \<h3 align="center">Resume Reviewer AI\</h3> \<p align="center"> AI-powered resume analysis, skill matching and improvement suggestions. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/resume-reviewer-ai](https://github.com/Sarayu-123/resume-reviewer-ai)">View Repository →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">VaarthaAnveshana\</h3> \<p align="center"> ML-based fake news verification using NLP and classification techniques. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/VaarthaAnveshana](https://github.com/Sarayu-123/VaarthaAnveshana)">View Repository →\</a> \</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">Doc Summarizer\</h3> \<p align="center"> Document summarization application built around Retrieval-Augmented Generation. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/Doc-Summarizer-](https://github.com/Sarayu-123/Doc-Summarizer-)">View Repository →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">AI Content Automation\</h3> \<p align="center"> Automated AI content generation and publishing workflow. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/n8n-ai-content-automation](https://github.com/Sarayu-123/n8n-ai-content-automation)">View Repository →\</a> \</p> \</td> \</tr> \</table>
 
 ---
 
