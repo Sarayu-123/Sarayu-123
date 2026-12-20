@@ -1,0 +1,31 @@
+<svg width="420" height="195" viewBox="0 0 420 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doc-Summarizer">
+  <defs>
+    <linearGradient id="cg_docsummarizer_dark" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="cbg_docsummarizer_dark" x1="0" y1="0" x2="420" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#08142C" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="417" height="192" rx="14" fill="url(#cbg_docsummarizer_dark)" stroke="url(#cg_docsummarizer_dark)" stroke-opacity="0.6" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="417" height="4.5" rx="2" fill="url(#cg_docsummarizer_dark)" />
+
+  <text x="22" y="34" fill="#93C5FD" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">02 // HYBRID RAG + RERANKER</text>
+  <rect x="294" y="18" width="106" height="22" rx="11" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.65" stroke-width="1" />
+  <circle cx="308" cy="29" r="3.5" fill="#3B82F6">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite" />
+  </circle>
+  <text x="318" y="33" fill="#93C5FD" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">LIVE VERCEL</text>
+
+  <text x="22" y="64" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="20" font-weight="800">Doc-Summarizer</text>
+
+  <text x="22" y="90" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Citation-enforced RAG &amp; map-reduce summarizer</text>
+  <text x="22" y="108" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">with Chroma + BM25 RRF, cross-encoder</text>
+  <text x="22" y="126" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">reranking (bge-reranker-base), and Gemini.</text>
+
+  <rect x="22" y="148" width="74" height="24" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.65" stroke-width="1" /><text x="59.0" y="164" text-anchor="middle" fill="#93C5FD" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">ChromaDB</text><rect x="103" y="148" width="48" height="24" rx="6" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.65" stroke-width="1" /><text x="127.0" y="164" text-anchor="middle" fill="#93C5FD" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">BM25</text><rect x="158" y="148" width="60" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-opacity="0.65" stroke-width="1" /><text x="188.0" y="164" text-anchor="middle" fill="#E2E8F0" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Gemini</text><rect x="225" y="148" width="60" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-opacity="0.65" stroke-width="1" /><text x="255.0" y="164" text-anchor="middle" fill="#E2E8F0" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Docker</text>
+  <text x="398" y="164" text-anchor="end" fill="#93C5FD" font-family="'Fira Code', ui-monospace, monospace" font-size="11" font-weight="700">OPEN ↗</text>
+</svg>

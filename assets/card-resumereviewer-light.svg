@@ -1,0 +1,31 @@
+<svg width="420" height="195" viewBox="0 0 420 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Resume Reviewer AI">
+  <defs>
+    <linearGradient id="cg_resumereviewer_light" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+    <linearGradient id="cbg_resumereviewer_light" x1="0" y1="0" x2="420" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FFF1F2" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="417" height="192" rx="14" fill="url(#cbg_resumereviewer_light)" stroke="url(#cg_resumereviewer_light)" stroke-opacity="0.6" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="417" height="4.5" rx="2" fill="url(#cg_resumereviewer_light)" />
+
+  <text x="22" y="34" fill="#BE123C" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">04 // FULL-STACK AI APP</text>
+  <rect x="294" y="18" width="106" height="22" rx="11" fill="#FFFFFF" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1" />
+  <circle cx="308" cy="29" r="3.5" fill="#F43F5E">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite" />
+  </circle>
+  <text x="318" y="33" fill="#BE123C" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">LIVE VERCEL</text>
+
+  <text x="22" y="64" fill="#0F172A" font-family="'Segoe UI', -apple-system, sans-serif" font-size="20" font-weight="800">Resume Reviewer AI</text>
+
+  <text x="22" y="90" fill="#334155" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Two-generation ATS resume scorer &amp; JD</text>
+  <text x="22" y="108" fill="#334155" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">skill-gap analyzer built with Next.js +</text>
+  <text x="22" y="126" fill="#334155" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">FastAPI (v2), Streamlit (v1), and Ollama.</text>
+
+  <rect x="22" y="148" width="88" height="24" rx="6" fill="#FFFFFF" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1" /><text x="66.0" y="164" text-anchor="middle" fill="#BE123C" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">TypeScript</text><rect x="117" y="148" width="67" height="24" rx="6" fill="#FFFFFF" stroke="#F97316" stroke-opacity="0.65" stroke-width="1" /><text x="150.5" y="164" text-anchor="middle" fill="#BE123C" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Next.js</text><rect x="191" y="148" width="67" height="24" rx="6" fill="#FFFFFF" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1" /><text x="224.5" y="164" text-anchor="middle" fill="#334155" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">FastAPI</text><rect x="265" y="148" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#F43F5E" stroke-opacity="0.65" stroke-width="1" /><text x="295.0" y="164" text-anchor="middle" fill="#334155" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Ollama</text>
+  <text x="398" y="164" text-anchor="end" fill="#BE123C" font-family="'Fira Code', ui-monospace, monospace" font-size="11" font-weight="700">OPEN ↗</text>
+</svg>

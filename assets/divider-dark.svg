@@ -1,0 +1,16 @@
+<svg width="880" height="24" viewBox="0 0 880 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Colorful Divider">
+  <defs>
+    <linearGradient id="divPrism_dark" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="20%" stop-color="#6366F1" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#06B6D4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="860" y2="12" stroke="url(#divPrism_dark)" stroke-width="2.5" />
+  <circle cx="440" cy="12" r="4.5" fill="#EC4899">
+    <animate attributeName="cx" values="60;820;60" dur="4.5s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#6366F1;#EC4899;#F59E0B;#06B6D4;#6366F1" dur="4.5s" repeatCount="indefinite" />
+  </circle>
+</svg>

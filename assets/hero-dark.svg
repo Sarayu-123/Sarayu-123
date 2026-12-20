@@ -1,0 +1,118 @@
+<svg width="880" height="280" viewBox="0 0 880 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="N Ch Krishna Sri Sarayu - Colorful AI/ML &amp; Full-Stack Hero">
+  <defs>
+    <linearGradient id="heroBg_dark" x1="0" y1="0" x2="880" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1A" />
+      <stop offset="55%" stop-color="#130F2E" />
+      <stop offset="100%" stop-color="#0E1A2E" />
+    </linearGradient>
+    <linearGradient id="prism_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="33%" stop-color="#EC4899" />
+      <stop offset="66%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <radialGradient id="aura1_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 140) rotate(90) scale(135 150)">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#090D1A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="aura2_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 240) rotate(90) scale(110 170)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#090D1A" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots_dark" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.6" />
+    </pattern>
+    <clipPath id="clipHero_dark">
+      <rect x="2" y="2" width="876" height="276" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipHero_dark)">
+    <rect x="2" y="2" width="876" height="276" rx="18" fill="url(#heroBg_dark)" />
+    <rect x="2" y="2" width="876" height="276" fill="url(#dots_dark)" />
+    <circle cx="720" cy="140" r="150" fill="url(#aura1_dark)" />
+    <circle cx="130" cy="240" r="140" fill="url(#aura2_dark)" />
+
+    <!-- Top rainbow accent bar -->
+    <rect x="2" y="2" width="876" height="5" fill="url(#prism_dark)" />
+
+    <!-- Subtle animated scanning shimmer line -->
+    <line x1="20" y1="30" x2="860" y2="30" stroke="url(#prism_dark)" stroke-opacity="0.25" stroke-width="1.5">
+      <animate attributeName="y1" values="24;258;24" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="y2" values="24;258;24" dur="7s" repeatCount="indefinite" />
+    </line>
+
+    <!-- Colorful corner accents -->
+    <path d="M18 36 V18 H36" stroke="#6366F1" stroke-width="2.5" fill="none" />
+    <path d="M844 18 H862 V36" stroke="#EC4899" stroke-width="2.5" fill="none" />
+    <path d="M18 244 V262 H36" stroke="#06B6D4" stroke-width="2.5" fill="none" />
+    <path d="M844 262 H862 V244" stroke="#F59E0B" stroke-width="2.5" fill="none" />
+
+    <!-- Status pill -->
+    <rect x="38" y="28" width="292" height="26" rx="13" fill="#3B0726" stroke="#F472B6" stroke-width="1" />
+    <circle cx="55" cy="41" r="4.5" fill="#EC4899">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="68" y="45" fill="#FBCFE8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6">OPEN TO AI/ML &amp; SWE INTERNSHIPS</text>
+
+    <!-- Main Name -->
+    <text x="38" y="98" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="32" font-weight="900" letter-spacing="-0.3">N Ch Krishna Sri Sarayu</text>
+    <text x="38" y="128" fill="#22D3EE" font-family="'Fira Code', ui-monospace, monospace" font-size="14" font-weight="700">AI/ML &amp; GENAI ENGINEER  ·  FULL-STACK BUILDER</text>
+
+    <!-- Rainbow bar + Colorful Equalizer -->
+    <rect x="38" y="143" width="160" height="3.5" rx="1.75" fill="url(#prism_dark)" />
+    <g transform="translate(212, 136)">
+      <rect x="0" y="4" width="4" height="10" rx="2" fill="#6366F1"><animate attributeName="height" values="4;14;6;12;4" dur="1.2s" repeatCount="indefinite" /><animate attributeName="y" values="10;0;8;2;10" dur="1.2s" repeatCount="indefinite" /></rect>
+      <rect x="8" y="2" width="4" height="12" rx="2" fill="#EC4899"><animate attributeName="height" values="12;4;14;6;12" dur="1.0s" repeatCount="indefinite" /><animate attributeName="y" values="2;10;0;8;2" dur="1.0s" repeatCount="indefinite" /></rect>
+      <rect x="16" y="6" width="4" height="8" rx="2" fill="#F59E0B"><animate attributeName="height" values="6;14;4;10;6" dur="1.35s" repeatCount="indefinite" /><animate attributeName="y" values="8;0;10;4;8" dur="1.35s" repeatCount="indefinite" /></rect>
+      <rect x="24" y="3" width="4" height="11" rx="2" fill="#06B6D4"><animate attributeName="height" values="10;5;14;7;10" dur="1.15s" repeatCount="indefinite" /><animate attributeName="y" values="4;9;0;7;4" dur="1.15s" repeatCount="indefinite" /></rect>
+      <rect x="32" y="5" width="4" height="9" rx="2" fill="#8B5CF6"><animate attributeName="height" values="5;13;7;14;5" dur="1.45s" repeatCount="indefinite" /><animate attributeName="y" values="9;1;7;0;9" dur="1.45s" repeatCount="indefinite" /></rect>
+    </g>
+
+    <!-- Focus lines -->
+    <text x="38" y="178" fill="#CBD5E1" font-family="'Fira Code', ui-monospace, monospace" font-size="12"><tspan fill="#EC4899" font-weight="700">focus:</tspan> Multi-Agent LangGraph · Hybrid RAG · NLP · Full-Stack AI</text>
+    <text x="38" y="201" fill="#CBD5E1" font-family="'Fira Code', ui-monospace, monospace" font-size="12"><tspan fill="#06B6D4" font-weight="700">base :</tspan> B.Tech CSE (AI &amp; ML) @ SNIST · Hyderabad, India</text>
+
+    <!-- Colorful Feature Chips -->
+    <rect x="38" y="222" width="128" height="26" rx="13" fill="#1E1B4B" stroke="#818CF8" stroke-width="1" />
+    <text x="102" y="239" text-anchor="middle" fill="#C7D2FE" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">5 LIVE APPS</text>
+
+    <rect x="176" y="222" width="164" height="26" rx="13" fill="#3B0726" stroke="#EC4899" stroke-width="1" />
+    <text x="258" y="239" text-anchor="middle" fill="#F9A8D4" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">7-AGENT WORKFLOWS</text>
+
+    <rect x="350" y="222" width="144" height="26" rx="13" fill="#1E293B" stroke="#06B6D4" stroke-opacity="0.5" stroke-width="1" />
+    <text x="422" y="239" text-anchor="middle" fill="#22D3EE" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">HYBRID RAG</text>
+
+    <!-- Right side: Colorful Rotating Orbital Core -->
+    <g transform="translate(718, 140)">
+      <circle cx="0" cy="0" r="88" stroke="#818CF8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="12 7" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="68" stroke="#F472B6" stroke-opacity="0.75" stroke-width="2.2" stroke-dasharray="42 16 14 16" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="48" stroke="url(#prism_dark)" stroke-width="2.5" fill="#0F172A" fill-opacity="0.92">
+        <animate attributeName="r" values="46;50;46" dur="3s" repeatCount="indefinite" />
+      </circle>
+
+      <text x="0" y="-3" text-anchor="middle" fill="#FFFFFF" font-family="'Fira Code', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1">SARAYU</text>
+      <text x="0" y="14" text-anchor="middle" fill="#F472B6" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="700">AI // LAB</text>
+
+      <!-- Orbital pills -->
+      <rect x="-126" y="-12" width="56" height="22" rx="11" fill="#1E1B4B" stroke="#818CF8" stroke-width="1" />
+      <text x="-98" y="3" text-anchor="middle" fill="#C7D2FE" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">AGENTS</text>
+
+      <rect x="74" y="-12" width="46" height="22" rx="11" fill="#1E293B" stroke="#22D3EE" stroke-width="1" />
+      <text x="97" y="3" text-anchor="middle" fill="#22D3EE" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">RAG</text>
+
+      <rect x="-35" y="-110" width="70" height="22" rx="11" fill="#3B0726" stroke="#F472B6" stroke-width="1" />
+      <text x="0" y="-95" text-anchor="middle" fill="#F9A8D4" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">GENAI</text>
+
+      <rect x="-35" y="88" width="70" height="22" rx="11" fill="#1E293B" stroke="#FBBF24" stroke-width="1" />
+      <text x="0" y="103" text-anchor="middle" fill="#FBBF24" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">PYTHON</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="876" height="276" rx="18" stroke="url(#prism_dark)" stroke-opacity="0.45" stroke-width="1.5" fill="none" />
+</svg>

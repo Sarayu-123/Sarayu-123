@@ -1,0 +1,31 @@
+<svg width="420" height="195" viewBox="0 0 420 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VaarthaAnveshana">
+  <defs>
+    <linearGradient id="cg_vaartha_dark" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="cbg_vaartha_dark" x1="0" y1="0" x2="420" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#180B2B" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="417" height="192" rx="14" fill="url(#cbg_vaartha_dark)" stroke="url(#cg_vaartha_dark)" stroke-opacity="0.6" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="417" height="4.5" rx="2" fill="url(#cg_vaartha_dark)" />
+
+  <text x="22" y="34" fill="#E9D5FF" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="700">03 // MULTILINGUAL NLP</text>
+  <rect x="294" y="18" width="106" height="22" rx="11" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1" />
+  <circle cx="308" cy="29" r="3.5" fill="#8B5CF6">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite" />
+  </circle>
+  <text x="318" y="33" fill="#E9D5FF" font-family="'Fira Code', ui-monospace, monospace" font-size="9.5" font-weight="700">LIVE VERCEL</text>
+
+  <text x="22" y="64" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="20" font-weight="800">VaarthaAnveshana</text>
+
+  <text x="22" y="90" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Multilingual fake news classifier blending</text>
+  <text x="22" y="108" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Sentence Transformers + TF-IDF with live</text>
+  <text x="22" y="126" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Google News RSS &amp; Wikipedia verification.</text>
+
+  <rect x="22" y="148" width="102" height="24" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1" /><text x="73.0" y="164" text-anchor="middle" fill="#E9D5FF" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Transformers</text><rect x="131" y="148" width="67" height="24" rx="6" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.65" stroke-width="1" /><text x="164.5" y="164" text-anchor="middle" fill="#E9D5FF" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">sklearn</text><rect x="205" y="148" width="67" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-opacity="0.65" stroke-width="1" /><text x="238.5" y="164" text-anchor="middle" fill="#E2E8F0" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">FastAPI</text><rect x="279" y="148" width="60" height="24" rx="6" fill="#0F172A" stroke="#334155" stroke-opacity="0.65" stroke-width="1" /><text x="309.0" y="164" text-anchor="middle" fill="#E2E8F0" font-family="'Fira Code', ui-monospace, monospace" font-size="10" font-weight="600">Docker</text>
+  <text x="398" y="164" text-anchor="end" fill="#E9D5FF" font-family="'Fira Code', ui-monospace, monospace" font-size="11" font-weight="700">OPEN ↗</text>
+</svg>

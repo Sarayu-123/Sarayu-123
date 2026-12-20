@@ -1,0 +1,25 @@
+<svg width="880" height="96" viewBox="0 0 880 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Colorful Footer">
+  <defs>
+    <linearGradient id="fw1_dark" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30" />
+      <stop offset="35%" stop-color="#EC4899" stop-opacity="0.30" />
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.30" />
+    </linearGradient>
+    <linearGradient id="fw2_dark" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.50" />
+      <stop offset="35%" stop-color="#EC4899" stop-opacity="0.50" />
+      <stop offset="70%" stop-color="#F59E0B" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.50" />
+    </linearGradient>
+    <clipPath id="fc_dark">
+      <rect x="0" y="0" width="880" height="96" rx="14" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fc_dark)">
+    <rect x="0" y="0" width="880" height="96" rx="14" fill="#090D1A" />
+    <path d="M0 48 C180 20 330 74 500 44 C660 16 760 64 880 40 L880 96 L0 96 Z" fill="url(#fw1_dark)" />
+    <path d="M0 64 C210 84 370 34 570 58 C710 74 795 44 880 60 L880 96 L0 96 Z" fill="url(#fw2_dark)" />
+    <text x="440" y="30" text-anchor="middle" fill="#FFFFFF" font-family="'Fira Code', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.6">THANKS FOR VISITING @SARAYU-123 // LET'S BUILD SOMETHING AMAZING</text>
+  </g>
+</svg>
