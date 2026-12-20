@@ -82,10 +82,7 @@ June 2025 – July 2025
 
 ---
 
-## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/nch-krishna-sri-sarayu/
-- GitHub: https://github.com/Sarayu-123
 - ## 📊 GitHub Statistics
 
 <p align="center">
@@ -93,6 +90,19 @@ June 2025 – July 2025
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarayu-123&layout=compact&theme=tokyonight" height="165"/>
 </p>
 
----
 
+---
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nch-krishna-sri-sarayu/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Sarayu-123">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer"/>
+</p>
 ⭐ Thanks for visiting my profile!
