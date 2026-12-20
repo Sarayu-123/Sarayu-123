@@ -1,6 +1,12 @@
-# Hi, I'm Sarayu! 👋
+<h1 align="center">Hi 👋, I'm Sarayu</h1>
 
-### AI & ML Engineering Student | GenAI Enthusiast | Developer
+<h3 align="center">
+AI & ML Engineering Student | Generative AI Enthusiast
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Exploring+Generative+AI+%26+LLMs;Learning+and+Building+Every+Day" />
+</p>
 
 I'm a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at SNIST.
 
@@ -29,6 +35,9 @@ I enjoy building practical applications using AI, Machine Learning, Generative A
 **Tools & Technologies:** Git, GitHub, Hugging Face, Streamlit, Docker
 
 **Core Subjects:** DBMS, Operating Systems, Computer Networks, OOP
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,fastapi,mysql,git,github,docker" />
+</p>
 
 ---
 
@@ -75,6 +84,12 @@ June 2025 – July 2025
 
 - LinkedIn: https://www.linkedin.com/in/nch-krishna-sri-sarayu/
 - GitHub: https://github.com/Sarayu-123
+- ## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Sarayu-123&show_icons=true&theme=tokyonight" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarayu-123&layout=compact&theme=tokyonight" height="165"/>
+</p>
 
 ---
 
