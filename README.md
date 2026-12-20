@@ -43,9 +43,32 @@ I enjoy building practical applications using AI, Machine Learning, Generative A
 
 ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
-
-\<table> \<tr> \<td width="50%"> \<h3 align="center">Resume Reviewer AI\</h3> \<p align="center"> AI-powered resume analysis, skill matching and improvement suggestions. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/resume-reviewer-ai](https://github.com/Sarayu-123/resume-reviewer-ai)">View Repository →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">VaarthaAnveshana\</h3> \<p align="center"> ML-based fake news verification using NLP and classification techniques. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/VaarthaAnveshana](https://github.com/Sarayu-123/VaarthaAnveshana)">View Repository →\</a> \</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">Doc Summarizer\</h3> \<p align="center"> Document summarization application built around Retrieval-Augmented Generation. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/Doc-Summarizer-](https://github.com/Sarayu-123/Doc-Summarizer-)">View Repository →\</a> \</p> \</td> \<td width="50%"> \<h3 align="center">AI Content Automation\</h3> \<p align="center"> Automated AI content generation and publishing workflow. \</p> \<p align="center"> \<a href="[https://github.com/Sarayu-123/n8n-ai-content-automation](https://github.com/Sarayu-123/n8n-ai-content-automation)">View Repository →\</a> \</p> \</td> \</tr> \</table>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Resume Reviewer AI</h3>
+      <p>AI-powered resume analysis, skill matching and improvement suggestions.</p>
+      <a href="https://github.com/Sarayu-123/resume-reviewer-ai">View Repository →</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>VaarthaAnveshana</h3>
+      <p>ML-based fake news verification using NLP and classification.</p>
+      <a href="https://github.com/Sarayu-123/VaarthaAnveshana">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Doc Summarizer</h3>
+      <p>Document summarization application built around RAG.</p>
+      <a href="https://github.com/Sarayu-123/Doc-Summarizer-">View Repository →</a>
+    </td>
+    <td width="50%" align="center">
+      <h3>AI Content Automation</h3>
+      <p>Automated AI content generation and publishing workflow.</p>
+      <a href="https://github.com/Sarayu-123/n8n-ai-content-automation">View Repository →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
